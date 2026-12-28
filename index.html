@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#123e35">
 <meta name="description" content="Explore Vietnam from Hạ Long Bay to Hội An. Find six destination guides, day plans and a personal list of saved places.">
-<title>VietAtlas — Explore Vietnam</title>
+<title>Vietstory — Explore Vietnam</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#103d34;--honey:#ffcb68;--paper:#faf9f4;--muted:#526a63;--serif:Georgia,'Times New Roman',serif;--edge:clamp(22px,6.4vw,112px)}
@@ -209,10 +209,10 @@ section:not(.hero){padding-block:36px 45px}
 <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
 </svg>
 <header><div class="wrap bar">
-<a class="brand" href="#top" aria-label="VietAtlas home"><svg viewBox="0 0 54 43" aria-hidden="true">
+<a class="brand" href="#top" aria-label="Vietstory home"><svg viewBox="0 0 54 43" aria-hidden="true">
 <circle cx="34" cy="13" r="10" fill="#ef9f3c"/>
 <path fill="#124738" d="M0 31q5-1 7-10l4-10q3-7 6 0l4 10 2 2 4-7q3-4 5 1l5 10 2 1 4-7q3-5 5 2l6 9-13-2c-17-4-29 6-41 1Z"/>
-<path fill="#228067" d="M1 35c14 3 26-9 52 0-15-3-26 0-35 2q-9 2-17-2Zm13 5q21-6 35-2c-13-1-23 5-35 2Z"/></svg>VietAtlas</a>
+<path fill="#228067" d="M1 35c14 3 26-9 52 0-15-3-26 0-35 2q-9 2-17-2Zm13 5q21-6 35-2c-13-1-23 5-35 2Z"/></svg>Vietstory</a>
 <nav aria-label="Primary" id="nav"><a class="active" href="#top">Discover</a><a href="#places">Destinations</a><button id="routes">Itineraries</button><a href="#tips">Travel tips</a></nav>
 <div class="side"><button class="pill" id="myTrip"><svg aria-hidden="true"><use href="#bookmark"/></svg>My trip<span hidden class="count"></span></button>
 <button class="burger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#menu"/></svg></button></div>
@@ -241,7 +241,7 @@ section:not(.hero){padding-block:36px 45px}
 <details><summary>Where will I find the places I save?</summary><p>Use the bookmark on any destination, then open My trip. Your list stays in this browser if local storage is available. Download a copy to keep the day plans when you switch devices.</p></details>
 </div></section>
 </main>
-<footer><div class="wrap end"><div><strong>VietAtlas</strong><p>Independent travel guide · Images are AI illustrations of each destination.</p></div><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap end"><div><strong>Vietstory</strong><p>Independent travel guide · Images are AI illustrations of each destination.</p></div><a href="#top">Back to top ↑</a></div></footer>
 <dialog id="modal" aria-labelledby="heading"><button class="circle close" aria-label="Close"><svg aria-hidden="true"><use href="#x"/></svg></button><div id="content"></div></dialog>
 <div class="toast" role="status"></div>
 <script>
@@ -332,8 +332,8 @@ function trip(){
 }
 function routes(){openPanel('<div class="panel"><h2 id="heading">Itineraries</h2><p>Choose a day plan or pair two nearby destinations.</p><h3>Coast & old town · 4 days</h3><p>Start with two nights in Đà Nẵng. Transfer to Hội An on day three and spend your last morning in the Old Town.</p>'+[3,1].map(i=>item(i,'routes')).join('')+'<h3>Rivers & islands · 5 days</h3><p>Spend two days in Ninh Bình. Set aside day three for the transfer to Hạ Long, then take an overnight cruise on days four and five.</p>'+[5,0].map(i=>item(i,'routes')).join('')+'<h3>More day plans</h3>'+[2,4].map(i=>item(i,'routes')).join('')+'</div>')}
 function download(){
- const text='VietAtlas — My trip\n\n'+saved.map(i=>{const p=places[i];return p.n+' · '+p.days+'\n'+p.plan.map(([t,s])=>t+'\n'+s).join('\n\n')+'\nhttps://vietnam.travel/'+p.source+'/'}).join('\n\n');
- const url=URL.createObjectURL(new Blob(['\ufeff'+text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='VietAtlas-trip.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000)
+ const text='Vietstory — My trip\n\n'+saved.map(i=>{const p=places[i];return p.n+' · '+p.days+'\n'+p.plan.map(([t,s])=>t+'\n'+s).join('\n\n')+'\nhttps://vietnam.travel/'+p.source+'/'}).join('\n\n');
+ const url=URL.createObjectURL(new Blob(['\ufeff'+text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Vietstory-trip.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000)
 }
 $('#myTrip').onclick=trip;$('#routes').onclick=routes;
 const menu=state=>{$('#nav').classList.toggle('shown',state);$('.burger').setAttribute('aria-expanded',state);$('.burger').innerHTML=icon(state?'x':'menu')};
